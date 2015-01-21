@@ -11,7 +11,7 @@
   - [Compiler](#compiler)
     - [At Cern](#at-cern)
     - [gcc 4.6](#gcc-46)
-    - [llvm 3.5](#llvm35)
+    - [llvm 3.5](#llvm-35)
 - [Compiling](#compiling)
   - [Installing Eclipse](#installing-eclipse)
   - [Importing the projects](#importing-the-projects)
