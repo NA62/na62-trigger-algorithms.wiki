@@ -72,7 +72,7 @@ sudo apt-get install libtbb-dev libboost1.55-all-dev
 
 Running on lxplus.cern.ch you can use the ```lxplus``` configuration of na62-trigger-test and add following to your ```.bashrc```:
 ```bash
-export LD_LIBRARY_PATH=/afs/cern.ch/sw/lcg/external/Boost/1.55.0_python2.7/x86_64-slc6-gcc47-opt/lib/:$LD_LIBRARY_PATH
+source /afs/cern.ch/sw/lcg/contrib/gcc/4.8.0/x86_64-slc6/setup.sh > /dev/null
 ```
 
 ## Example installation
