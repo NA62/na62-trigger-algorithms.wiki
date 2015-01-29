@@ -23,7 +23,7 @@
 
 # Guideline
 
-If you want to develop trigger algorithms that should run in the PC-farm, you need to clone this repository and na62-farm-lib. As these are eclipse projects you should import them into your eclipse workspace. Testing the algorithms should be done by cloning [[na62-trigger-test|https://github.com/NA62/na62-trigger-test/wiki]] which links this project and na62-farm-lib.
+If you want to develop trigger algorithms that should run in the PC-farm, you need to clone this repository and na62-farm-lib. As these are eclipse projects you should import them into your eclipse workspace (see [this](#importing-the-projects)). Testing the algorithms should be done by cloning [[na62-trigger-test|https://github.com/NA62/na62-trigger-test/wiki]] which links this project and na62-farm-lib.
 
 # Getting the code
 For a more advanced way to clone the code within the PC-farm see [[this link|https://github.com/NA62/na62-farm/wiki/Development]]
@@ -143,13 +143,13 @@ For the initial building you should select any cpp file of the na62-trigger-test
 If you want to test trigger algorithms you have to execute the [[trigger-test project|https://github.com/NA62/na62-trigger-test/wiki]] project. Therefore select any file out of this project and click the green run button at the bar at the top.
 
 ## Configuring trigger-test
- Some of the available options for this program are:
+The trigger-test binary must be called with a list of header files (see [[InputFileFormat|https://github.com/NA62/na62-trigger-test/wiki/InputFileFormat]]) like ```files/cedar*.txt``` and a list of parameters:
 <dl>
-  <dt>rawInputPath</dt>
-  <dd>Path to the directory containing all the raw binary files to be read (see [[InputFileFormat|https://github.com/NA62/na62-trigger-test/wiki/InputFileFormat]])</dd>
   <dt>activeSourceIDs</dt>
-  <dd>List of Source IDs to be used</dd>
-  <dt>maxEventNum</dt>
+  <dd>Coma separated list of Source IDs to be used</dd>
+  <dt>timestampSourceID</dt>
+  <dd>The sourceID of the detector used to define the global event timestamp</dd>
+  <dt>maxEventNum (optional)</dt>
   <dd>Maximum number of events to be processed</dd>
 </dl>
 To specify these options while running within eclipse, you should click the right button next to the run button and then `Run Configurations`:
