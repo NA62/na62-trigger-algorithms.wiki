@@ -125,6 +125,11 @@ wget http://ftp.fau.de/eclipse/technology/epp/downloads/release/luna/R/eclipse-c
 sudo tar -xvzf eclipse-cpp*.tar.gz -C /usr/share/
 sudo ln -s /usr/share/eclipse/eclipse /usr/bin/
 ```
+Afterwards you should install the git plugin:
+ - Go to Help -> Install New Software
+ - Select the Luna URI in the "Work with:" drop-down menu
+ - Select Collaboration -> Eclipse Git Team Provider
+![](https://raw.githubusercontent.com/NA62/na62-farm-docs/master/wiki-images/eclipse/gitPlugin.png)
 
 ## Importing the projects
 In eclipse click `File->Import->General->"Existing Projects into Workspace"`
