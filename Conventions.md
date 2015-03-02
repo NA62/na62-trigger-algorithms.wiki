@@ -6,8 +6,9 @@ The L1 and L2 specific algorithms should be implemented within the folders ```l1
 
 # Code conventions
 Here's a rough list of conventions I try to stick to:
- - CamelCase (don't use '_' in Methode/Variable names expect in following point)
+ - CamelCase (don't use '_' in Methode/Variable names expect in following two points)
  - Instance variables are lower case and end with ```_``` e.g. ```int someVar_;```
+ - Global constants are written uppercase with ```_``` between every word like ```#define SOURCE_ID_L0TP 0x40```
  - Class names are capitalized as in ```class SomeClass {```
  - Method names are in lower case e.g. ```void doSomething() {```
 
