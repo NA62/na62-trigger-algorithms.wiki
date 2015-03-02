@@ -11,7 +11,8 @@
   - [Compiler](#compiler)
     - [At Cern](#at-cern)
     - [gcc 4.6](#gcc-46)
-    - [llvm 3.5](#llvm-35)
+    - [llvm 3.5/OS X](#llvm-35--os-x)
+      - [Installation using fink](#installation-using-fink)
 - [Compiling](#compiling)
   - [Installing Eclipse](#installing-eclipse)
   - [Importing the projects](#importing-the-projects)
@@ -114,8 +115,16 @@ To use gcc 4.6 you need to compile with ```--std=c++0x``` instead of ```--std=c+
 Just activate the gcc4.6 configuration by right-clicking the na62-trigger-test project and selecting ```Build Configurations -> Set Active -> gcc4.6```
 ![](https://raw.githubusercontent.com/NA62/na62-farm-docs/master/wiki-images/eclipse/gcc4_6-build-configuration.png)
 
-### llvm 3.5
+### llvm 3.5 / OS X
 If you have a MAC you most probably need to switch to the llvm 3.5 setting similar to what is described in  [gcc 4.6](#gcc-46)
+
+#### Installation using fink
+Using fink on a MAC running OS X the installation should roughly look like following:
+```
+fink install eclipse
+fink install gdb
+```
+Then you have to sign gdb as explained here: https://sourceware.org/gdb/wiki/BuildingOnDarwin
 
 # Compiling
 ## Installing Eclipse
