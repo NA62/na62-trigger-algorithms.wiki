@@ -29,7 +29,11 @@ These methods are called after each event building (L1 and L2 event building) wi
 Please keep the TriggerProcessor classes clean and outsource your code into the "l1", "l2" and "common" folders. Also feel free to provide external libraries to be used within the TrigerProcessor implementations.
 
 Following sections show how you can access the raw data as it has been sent within MEPs. Please see also example codes in the [[examples|https://github.com/NA62/na62-trigger-algorithms/tree/examples]] branch.
-#### Accessing L0 data
+
+#### Accessing data
+Please see [[Lazy-decoding]] for the way to access the decoded version of the raw data. The following chapters only describe if you want to access the raw data without any decoding:
+
+##### Accessing L0 data
 ```C++
 // Access a specific detector:
 
@@ -56,7 +60,7 @@ for (int i = 0; i != SourceIDManager::NUMBER_OF_L0_DATA_SOURCES; i++) {
 }
 ```
 
-#### Accessing LKr data
+##### Accessing LKr data
 ```C++
 std::vector<uint16_t> localCreamIDsToRequestNonZSuppressedData;
 for (int localCreamID = event->getNumberOfZSuppressedLkrFragments() - 1;
