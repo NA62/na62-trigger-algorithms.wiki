@@ -1,5 +1,3 @@
-# CREAM data
-
 ## Zero suppression
 After L1 the data from the CREAMs is requested with so called MRPs. These store a flag called ```requestZeroSuppressed``` which can be set in two different ways:
 
