@@ -1,4 +1,4 @@
-# Lazy Decoding
+## Overview
 Raw data coming from the detectors can be decoded by using the ```DecoderHandler``` class. This handler implements a lazy decoding which means that data fragments are automatically decoded but not before you request a read access to it.
 
 ## DecoderHandler
