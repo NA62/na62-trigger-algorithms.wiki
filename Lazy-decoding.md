@@ -26,7 +26,7 @@ uint_fast8_t processKtagTrigger(DecoderHandler& decoder) {
 		const uint64_t* const edge_times = fragment->getTimes();
 		const uint_fast8_t* const edge_chIDs = fragment->getChIDs();
 		const uint_fast8_t* const edge_tdcIDs = fragment->getTdcIDs();
-		const uint_fast8_t* const edge_IDs = fragment->getIDs();
+		const bool* const edge_isLeadings = fragment->getIsLeadings();
 
 		fragmentSpecificVariables[fragment->getFragmentNumber()] = someMethod(fragment);
    	}
