@@ -1,10 +1,10 @@
 The L1 trigger type is represented by the bits 8-15 of ``TriggerTypeWord``:
  
 * L1 trigger type (not definite) format for physics triggers is
- * bit 8: chod trigger (0 if failed, 1 if succeeded or bypassed)
- * bit 9: rich trigger (0 if failed, 1 if succeeded or bypassed)
- * bit 10: ktag trigger (0 if failed, 1 if succeeded or bypassed)
- * bit 11: lav trigger (0 if failed, 1 if succeeded or bypassed)
+ * bit 8: [[chod trigger]] (0 if failed, 1 if succeeded or bypassed)
+ * bit 9: [[rich trigger]] (0 if failed, 1 if succeeded or bypassed)
+ * bit 10: [[ktag trigger]] (0 if failed, 1 if succeeded or bypassed)
+ * bit 11: [[lav trigger]] (0 if failed, 1 if succeeded or bypassed)
  * bits 12-13-14: not filled
  * bit 15: set to 1 if L1 trigger is in flagging mode, set to 0 otherwise (cutting mode)
 * L1 trigger type for special triggers is 0xFF for SOB(Start Of Burst) and 0xFF for EOB(End Of Burst)
