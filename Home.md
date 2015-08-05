@@ -10,4 +10,4 @@ The dataflow and code structure is explained in the wiki page [[Structure]].
 ## Configuration
  * [[TriggerBypassing]]
  * [[Downscaling]]
- * [[FlagMode]]
+ * [[Flagging Mode]]
