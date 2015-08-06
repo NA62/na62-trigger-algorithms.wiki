@@ -23,8 +23,8 @@ The following trigger algorithms (except for LAV) have been implemented and depl
  * [[LAV hit multiplicity]]
 
 The effect of L1 trigger algorithms on 2015 data can be seen from: 
-* Run 2712 (Bursts 0-66 only) with:
+* Run 2712 (bursts 0-66 only) with:
  * KTAG-CHOD-RICH trigger algorithms enabled. 
  * NA62 PC-farm executed in cutting mode and only events with !KTAG && !CHOD && !RICH being rejected. 
  * the verdicts of KTAG-CHOD-RICH trigger algorithms recorded in [[L1 trigger type]]. 
-* Run 2751 (from burst 17 onwards) for KTAG L1 trigger algorithm executed in [[Flagging mode]].
+* Run 2751 (from burst 17) for KTAG L1 trigger algorithm executed in [[Flagging mode]].
