@@ -25,4 +25,4 @@ The following trigger algorithms (except for LAV) have been implemented and depl
 See: 
 * Run 2712 (Bursts 0-66 only) for KTAG-CHOD-RICH L1 trigger algorithms executed in cutting mode. 
 Trigger decoding can be found in [[L1 trigger type]]. 
-* Run Number 2714 for KTAG L1 trigger algorithm executed in [[Flagging mode]].
+* Run 2714 for KTAG L1 trigger algorithm executed in [[Flagging mode]].
