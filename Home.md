@@ -15,7 +15,7 @@ The dataflow and code structure is explained in the wiki page [[Structure]].
 ## L1 Trigger Algorithms
 All L1 trigger algorithms have been tested on 2014 data (to see details click [here](https://indico.cern.ch/event/400821/#preview:1100417)).
 
-The following trigger algorithms (except for LAV) have been implemented within the NA62 PC-farm framework:
+The following trigger algorithms (except for LAV) have been implemented and deployed within the NA62 PC-farm framework:
  * [[KTAG sector multiplicity]]
  * [[CHOD hit multiplicity]]
  * [[RICH hit multiplicity]]
