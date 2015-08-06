@@ -22,7 +22,6 @@ The following trigger algorithms (except for LAV) have been implemented and depl
  * [[RICH hit spread]]
  * [[LAV hit multiplicity]]
 
-See: 
-* Run 2712 (Bursts 0-66 only) for KTAG-CHOD-RICH L1 trigger algorithms executed in cutting mode. 
-Trigger decoding can be found in [[L1 trigger type]]. 
+The effect of L1 trigger algorithms on 2015 data can be seen from: 
+* Run 2712 (Bursts 0-66 only), where KTAG-CHOD-RICH trigger algorithms are enabled. The NA62 PC-farm is executed in cutting mode and only events with !KTAG && !CHOD && !RICH are rejected. The verdicts of KTAG-CHOD-RICH trigger algorithms are recorded in [[L1 trigger type]]. 
 * Run 2714 for KTAG L1 trigger algorithm executed in [[Flagging mode]].
