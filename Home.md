@@ -13,6 +13,7 @@ The dataflow and code structure is explained in the wiki page [[Structure]].
  * [[Flagging Mode]]
 
 ## L1 Trigger Algorithms
+The following trigger algorithms have been implemented within the framework and tested on 2014 data. 
  * [[KTAG sector multiplicity]]
  * [[CHOD hit multiplicity]]
  * [[RICH hit multiplicity]]
