@@ -17,4 +17,5 @@ The following trigger algorithms have been implemented within the NA62 PC-farm f
  * [[KTAG sector multiplicity]]
  * [[CHOD hit multiplicity]]
  * [[RICH hit multiplicity]]
- * [[RICH hit spread]] 
+ * [[RICH hit spread]]
+ * [[LAV hit multiplicity]]
