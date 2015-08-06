@@ -11,3 +11,8 @@ The dataflow and code structure is explained in the wiki page [[Structure]].
  * [[TriggerBypassing]]
  * [[Downscaling]]
  * [[Flagging Mode]]
+
+## L1 Trigger Algorithms
+ * [[KTAG trigger]]
+ * [[CHOD trigger]]
+ * [[RICH trigger]] 
