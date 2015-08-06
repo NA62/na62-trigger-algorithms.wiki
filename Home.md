@@ -13,7 +13,7 @@ The dataflow and code structure is explained in the wiki page [[Structure]].
  * [[Flagging Mode]]
 
 ## L1 Trigger Algorithms
-The following trigger algorithms have been implemented within the NA62 PC-farm framework and tested on 2014 data (details have been presented at the Physics Analysis meeting in June 2015 [here](https://indico.cern.ch/event/400821/#preview:1100417))
+The following trigger algorithms have been implemented within the NA62 PC-farm framework and tested on 2014 data (details presented at the NA62 Physics Analysis meeting in June 2015 [here](https://indico.cern.ch/event/400821/#preview:1100417))
  * [[KTAG sector multiplicity]]
  * [[CHOD hit multiplicity]]
  * [[RICH hit multiplicity]]
