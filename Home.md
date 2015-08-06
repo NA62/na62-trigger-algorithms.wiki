@@ -13,6 +13,7 @@ The dataflow and code structure is explained in the wiki page [[Structure]].
  * [[Flagging Mode]]
 
 ## L1 Trigger Algorithms
- * [[KTAG trigger]]
- * [[CHOD trigger]]
- * [[RICH trigger]] 
+ * [[KTAG sector multiplicity]]
+ * [[CHOD hit multiplicity]]
+ * [[RICH hit multiplicity]]
+ * [[RICH hit spread]] 
