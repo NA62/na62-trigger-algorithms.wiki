@@ -1,0 +1,1 @@
+Cut on the number of KTAG sectors fired in time with respect to the L0 trigger
