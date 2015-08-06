@@ -27,4 +27,4 @@ The effect of L1 trigger algorithms on 2015 data can be seen from:
  * KTAG-CHOD-RICH trigger algorithms enabled. 
  * NA62 PC-farm executed in cutting mode and only events with !KTAG && !CHOD && !RICH being rejected. 
  * the verdicts of KTAG-CHOD-RICH trigger algorithms recorded in [[L1 trigger type]]. 
-* Run 2714 for KTAG L1 trigger algorithm executed in [[Flagging mode]].
+* Run 2751 (from burst 17 onwards) for KTAG L1 trigger algorithm executed in [[Flagging mode]].
