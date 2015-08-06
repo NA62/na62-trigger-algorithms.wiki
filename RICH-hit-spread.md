@@ -1,0 +1,1 @@
+Cut on the spread in x and y of RICH hits in time with respect to the L0 trigger.
