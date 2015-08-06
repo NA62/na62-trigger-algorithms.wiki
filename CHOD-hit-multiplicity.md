@@ -1,0 +1,1 @@
+Cut on the number of CHOD slabs fired in time with respect to the L0 trigger.
