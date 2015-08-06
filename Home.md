@@ -21,4 +21,5 @@ The following trigger algorithms (except for LAV) have been implemented and depl
  * [[RICH hit multiplicity]]
  * [[RICH hit spread]]
  * [[LAV hit multiplicity]]
+
 See Run Number 2712 (Bursts 0-66 only) on 30-07-2015 for KTAG-CHOD-RICH L1 trigger algorithms executed in cutting mode.See Run Number 2714 on 30-07-2015 for KTAG L1 trigger algorithm executed in flagging mode.
