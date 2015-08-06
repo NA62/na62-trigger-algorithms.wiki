@@ -1,7 +1,7 @@
 The L1 trigger type is represented by the bits 8-15 of ``TriggerTypeWord``:
  
 * L1 trigger type (not definite) format for physics triggers is
- * bit 8: [[chod trigger]] (0 if failed, 1 if succeeded or bypassed)
+ * bit 8: [[CHOD hit multiplicity]] (0 if failed, 1 if succeeded or bypassed)
  * bit 9: [[rich trigger]] (0 if failed, 1 if succeeded or bypassed)
  * bit 10: [[ktag trigger]] (0 if failed, 1 if succeeded or bypassed)
  * bit 11: [[lav trigger]] (0 if failed, 1 if succeeded or bypassed)
