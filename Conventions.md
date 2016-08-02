@@ -4,8 +4,8 @@ To prevent git conflicts and ugly histories, please always format your code with
 # File structure
 The L1 and L2 specific algorithms should be implemented within the folders ```l1``` and ```l2```. Code that is shared by L1 and L2 should be stored in ```common```. Within all these three folders code related to one detector should always be stored in a detector specific folder as in ```l1/straw/``` unless the code is supposed to be reused by other detectors.
 
-# Code conventions
-Here's a rough list of conventions I try to stick to:
+# Code conventions:
+## Naming conventions
  - CamelCase (don't use '_' in Methode/Variable names except in following two points)
  - Non-static instance variables are lower case and end with ```_``` e.g. ```int someVar_;```
  - Static instance variables are upper case and end with ```_``` e.g. ```static int SomeVar_;```
@@ -13,6 +13,55 @@ Here's a rough list of conventions I try to stick to:
  - Global constants are written uppercase with ```_``` between every word like ```#define SOURCE_ID_L0TP 0x40```
  - Class names are capitalized as in ```class SomeClass {```
  - Method names are in lower case e.g. ```void doSomething() {```
+
+## Flow of control conventions
+Avoid using 
+```
+if(condition)
+    doSomething();
+else
+    doSomethingElse();
+```
+except for the simplest of cases. Otherwise use 
+```
+if(condition) {
+    doSomething();
+}
+else {
+    doSomethingElse();
+}
+```
+One should also note that else statements should be on their own line, however `else if` may occupy a single line. You will likely need to change this preference in your code formatter.
+
+_Never_ use 
+```
+for(int i=0; i < 10; i++)
+    doSomethingWithI(i);
+```
+instead of 
+```
+for(int i=0; i < 10; i++) {
+    doSomethingWithI(i);
+}
+```
+
+## Comments
+Code that is commented out should ideally have no space between the slashes and the code. For example:
+```
+if(condition) {
+    //commentedOutFunction();
+    functionWeAreTryingOut();
+}
+```
+
+Comments explaining the code should always have a space between the slashes and the actual comment. For example:
+```
+if(condition) {
+    // This ensures that no more than two hits have been detected
+    hitDetectorFunction();
+}
+```
+
 
 ## C++11
 Use c++11 syntax and objects like in following examples:
