@@ -7,8 +7,8 @@ The L1 and L2 specific algorithms should be implemented within the folders ```l1
 # Code conventions
 Here's a rough list of conventions I try to stick to:
  - CamelCase (don't use '_' in Methode/Variable names except in following two points)
- - Static instance variables are lower case and end with ```_``` e.g. ```static int someVar_;```
- - Non-static instance variables are upper case and end with ```_``` e.g. ```int SomeVar_;```
+ - Non-static instance variables are lower case and end with ```_``` e.g. ```int someVar_;```
+ - Static instance variables are upper case and end with ```_``` e.g. ```static int SomeVar_;```
  - Local variables are lower case _**without**_ a ```_``` e.g. ```int someVar;```
  - Global constants are written uppercase with ```_``` between every word like ```#define SOURCE_ID_L0TP 0x40```
  - Class names are capitalized as in ```class SomeClass {```
