@@ -54,14 +54,13 @@ if(condition) {
 }
 ```
 
-Comments explaining the code should always have a space between the slashes and the actual comment. For example:
+Comments explaining the code should always have a space between the slashes and the actual comment. While developing feel free to comment in your first language, but please make sure that comments are translated to English before committing your code. For example:
 ```
 if(condition) {
     // This ensures that no more than two hits have been detected
     hitDetectorFunction();
 }
 ```
-
 
 ## C++11
 Use c++11 syntax and objects like in following examples:
