@@ -62,6 +62,14 @@ if(condition) {
 }
 ```
 
+Comments after `for` loops must be _after_ the opening brace like so:
+
+```
+for (int a = 0; a < 10; a++) { // Looping over the hits
+...
+}
+```
+
 ## C++11
 Use c++11 syntax and objects like in following examples:
 - Range-based loops:
