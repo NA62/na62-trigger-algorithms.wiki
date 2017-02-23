@@ -36,6 +36,8 @@ Then you can clone your forked repository via (please adjust YourUserName with y
 git clone git@github.com:YourUserName/na62-trigger-algorithms.git
 ```
 
+__NB__: To ease setup make sure you clone inside your Eclipse workspace.
+
 Don't forget to upload your ssh-key before cloning!
 
 After you've implemented your changes you can send a Pull Request. I will have a look at your commits and accept the request asap.
@@ -45,6 +47,8 @@ If you don't want to contribute to the project but only run it you can directly 
 ```
 git clone https://github.com/NA62/na62-trigger-algorithms.git
 ```
+
+__NB__: To ease setup make sure you clone inside your Eclipse workspace.
 
 ## git branches
 All PC-Farm frameworks are developed based on the git flow paradigm. To get familiar with git and git flow please see following links:
@@ -59,7 +63,7 @@ Always code in specific branches like ```feature/yourFeature``` where ```yourFea
  * ```git flow feature finish yourFeature```
 
 # Dependencies
-The trigger-algorithms project is only a library linked by na62-trigger-test and linking another library called na62-farm-lib. To install these dependencies please do following:
+The trigger-algorithms project is only a library linked by na62-trigger-test and linking another library called na62-farm-lib. To install these dependencies please do following from inside your Eclipse workspace:
 ```
 git clone https://github.com/NA62/na62-farm-lib.git
 git clone https://github.com/NA62/na62-trigger-test.git
@@ -69,7 +73,13 @@ Additionally you need to have boost 1.55 and tbb installed:
 ```bash
 # Debian:
 sudo apt-get install libtbb-dev libboost1.55-all-dev
+
+# OSX:
+brew install tbb
+brew install boost
 ```
+
+The [XMLPreProcessor](https://github.com/nlurkin/XMLPreProcessor) library is also required. You will need to download this to your workspace and then `make` it.
 
 Running on lxplus.cern.ch you can use the ```lxplus``` configuration of na62-trigger-test and add following to your ```.bashrc```:
 ```bash
