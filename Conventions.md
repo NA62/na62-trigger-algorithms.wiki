@@ -35,12 +35,28 @@ One should also note that else statements should be on their own line, however `
 
 _Never_ use 
 ```
-for(int i=0; i < 10; i++)
+for(int i = 0; i < 10; i++)
     doSomethingWithI(i);
 ```
 instead of 
 ```
-for(int i=0; i < 10; i++) {
+for(int i = 0; i < 10; i++) {
+    doSomethingWithI(i);
+}
+```
+
+Additionally, do not use `!=` as the comparator in your loops. It is quite easy to accidentally get past your threshold value and create an infinite loop. Thus
+
+```
+for (int i = 0; i < 10; i++) {
+    doSomethingWithI(i);
+}
+```
+
+is preferred to 
+
+```
+for (int i = 0; i != 10; i++) {
     doSomethingWithI(i);
 }
 ```
